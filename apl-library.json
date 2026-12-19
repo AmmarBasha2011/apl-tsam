@@ -1,0 +1,20 @@
+{
+  "name": "tsam",
+  "package": "tsam",
+  "version": "1.0.0",
+  "title": "مكتبة tsam للغة APL",
+  "description": "مكتبة tsam للغة APL. كلمات عربية للغة APL تلف حزمة tsam.",
+  "entry": "tsam_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tsam"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tsam"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tsam"
+}
